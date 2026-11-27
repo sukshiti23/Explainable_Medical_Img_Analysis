@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "explainable-medical-xai"
+version = "1.0.0"
+description = "Explainable multi-label chest X-ray classification with TensorFlow DenseNet121 and Grad-CAM"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = [
+  "tensorflow>=2.15,<2.19", "numpy>=1.26,<2.1", "pandas>=2.1,<3.0",
+  "scikit-learn>=1.4,<2.0", "matplotlib>=3.8,<4.0",
+  "opencv-python-headless>=4.9,<5.0", "Pillow>=10.2,<12.0",
+  "streamlit>=1.33,<2.0", "tensorboard>=2.15,<2.19", "PyYAML>=6.0,<7.0"
+]
+
+[tool.setuptools]
+py-modules = ["train", "evaluate", "predict"]
+
+[tool.setuptools.packages.find]
+include = ["app*", "datasets*", "models*", "utils*"]

@@ -1,0 +1,19 @@
+services:
+  app:
+    build: .
+    command: streamlit run app/streamlit_app.py --server.address=0.0.0.0
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./checkpoints:/project/checkpoints:ro
+      - ./configs:/project/configs:ro
+    restart: unless-stopped
+  train:
+    build: .
+    command: python train.py --config configs/config.yaml
+    volumes:
+      - ./data:/project/data:ro
+      - ./checkpoints:/project/checkpoints
+      - ./outputs:/project/outputs
+      - ./reports:/project/reports
+    profiles: ["training"]

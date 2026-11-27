@@ -1,0 +1,57 @@
+project:
+  name: Explainable Deep Learning for Automated Medical Image Abnormality Detection and Classification
+  seed: 42
+  device: auto
+data:
+  root: data/raw
+  metadata_csv: data/raw/Data_Entry_2017.csv
+  image_dir: data/raw/images
+  image_size: 224
+  channels: 3
+  batch_size: 16
+  cache: false
+  train_fraction: 0.70
+  validation_fraction: 0.15
+  test_fraction: 0.15
+  num_parallel_calls: 4
+  labels:
+    - Atelectasis
+    - Cardiomegaly
+    - Effusion
+    - Infiltration
+    - Mass
+    - Nodule
+    - Pneumonia
+    - Pneumothorax
+    - Consolidation
+    - Edema
+    - Emphysema
+    - Fibrosis
+    - Pleural_Thickening
+    - Hernia
+model:
+  architecture: DenseNet121
+  weights: imagenet
+  dropout: 0.30
+  fine_tune: true
+  fine_tune_at: 300
+  pretrained_weights: imagenet
+training:
+  epochs: 20
+  learning_rate: 0.0001
+  fine_tune_learning_rate: 0.00001
+  optimizer: adam
+  loss: binary_crossentropy
+  threshold: 0.50
+  mixed_precision: true
+  early_stopping_patience: 5
+  reduce_lr_patience: 2
+  resume: false
+  checkpoint_dir: checkpoints
+  output_dir: outputs
+  log_dir: reports/tensorboard
+app:
+  model_path: checkpoints/best_model.keras
+  threshold: 0.50
+  top_k: 5
+  gradcam_layer: null
