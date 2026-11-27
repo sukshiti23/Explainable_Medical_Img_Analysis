@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+from asyncio.log import logger
 import csv
 from pathlib import Path
 import tensorflow as tf
@@ -29,6 +30,11 @@ def main() -> None:
     logger.info("Using %s", device)
     data = config["data"]
     frame = load_metadata(data["metadata_csv"], data["image_dir"], data["labels"])
+
+# Use only the first 5000 available images
+    frame = frame.head(5000)
+
+    logger.info(f"Training using {len(frame)} images")
     train_frame, val_frame, _ = split_metadata(
         frame, data["train_fraction"], data["validation_fraction"], config["project"]["seed"])
     train_data = make_dataset(train_frame, data["labels"], data["image_size"], data["batch_size"],

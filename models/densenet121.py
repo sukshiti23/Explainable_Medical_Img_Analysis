@@ -11,7 +11,10 @@ def build_model(num_classes: int = 14, image_size: int = 224,
     if num_classes < 1:
         raise ValueError("num_classes must be positive.")
     backbone = tf.keras.applications.DenseNet121(
-        include_top=False, weights=weights, input_shape=(image_size, image_size, 3))
+    include_top=False,
+    weights=weights,
+    input_shape=(image_size, image_size, 3)
+)
     backbone.trainable = bool(fine_tune)
     if fine_tune:
         for layer in backbone.layers[:fine_tune_at]:

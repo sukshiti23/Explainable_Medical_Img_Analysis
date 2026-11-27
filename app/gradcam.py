@@ -25,7 +25,10 @@ def make_gradcam(model: tf.keras.Model, batch: np.ndarray, class_index: int,
     backbone = model.get_layer("densenet121")
     # The nested backbone output is the final spatial feature map and keeps the
     # gradient graph connected to the outer classifier across Keras versions.
-    grad_model = tf.keras.Model(model.inputs, [backbone.output, model.output])
+    grad_model = tf.keras.Model(
+        model.inputs,
+        [backbone.output, model.output],
+    )
     with tf.GradientTape() as tape:
         conv_output, predictions = grad_model(batch, training=False)
         target_score = predictions[:, class_index]

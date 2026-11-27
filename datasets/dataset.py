@@ -14,31 +14,46 @@ NO_FINDING = "No Finding"
 
 def load_metadata(csv_path: str | Path, image_dir: str | Path,
                   labels: Sequence[str]) -> pd.DataFrame:
-    """Load the official CSV, encode its pipe-separated labels, and resolve files."""
+    """Load metadata and keep only images that exist on disk."""
     csv_path = Path(csv_path)
     if not csv_path.is_file():
         raise FileNotFoundError(f"NIH metadata CSV not found: {csv_path}")
+
     frame = pd.read_csv(csv_path)
+
     required = {"Image Index", "Finding Labels", "Patient ID"}
     missing = required.difference(frame.columns)
     if missing:
         raise ValueError(f"Metadata is missing required columns: {sorted(missing)}")
-    findings = frame["Finding Labels"].fillna("").map(lambda value: set(str(value).split("|")))
+
+    # Create one binary column per disease
+    findings = frame["Finding Labels"].fillna("").map(
+        lambda value: set(str(value).split("|"))
+    )
+
     for label in labels:
-        frame[label] = findings.map(lambda values: int(label in values)).astype("int8")
+        frame[label] = findings.map(
+            lambda values: int(label in values)
+        ).astype("int8")
+
     image_root = Path(image_dir)
-    names = set(frame["Image Index"].astype(str))
-    flat_paths = {name: image_root / name for name in names
-                  if (image_root / name).is_file()}
-    if len(flat_paths) != len(names):
-        discovered = {path.name: path for path in image_root.rglob("*") if path.is_file()}
-        flat_paths.update({name: discovered[name] for name in names - flat_paths.keys()
-                           if name in discovered})
-    missing_images = names - flat_paths.keys()
-    if missing_images:
-        preview = ", ".join(sorted(missing_images)[:5])
-        raise FileNotFoundError(f"{len(missing_images)} images are missing under {image_root}: {preview}")
-    frame["image_path"] = frame["Image Index"].map(lambda name: str(flat_paths[str(name)]))
+
+    # Find all available images
+    discovered = {path.name: path for path in image_root.rglob("*.png")}
+
+    # Keep only rows whose image exists
+    frame = frame[frame["Image Index"].isin(discovered.keys())].copy()
+
+    # Map image paths
+    frame["image_path"] = frame["Image Index"].map(
+        lambda name: str(discovered[name])
+    )
+
+    # Limit dataset to first 5000 images
+    frame = frame.head(5000).reset_index(drop=True)
+
+    print(f"Using {len(frame)} images for training.")
+
     return frame
 
 
