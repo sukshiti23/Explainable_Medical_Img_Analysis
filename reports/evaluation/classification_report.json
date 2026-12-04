@@ -1,0 +1,380 @@
+{
+  "Atelectasis": {
+    "0": {
+      "precision": 0.8948035487959443,
+      "recall": 1.0,
+      "f1-score": 0.9444816053511705,
+      "support": 706.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 83.0
+    },
+    "accuracy": 0.8948035487959443,
+    "macro avg": {
+      "precision": 0.44740177439797213,
+      "recall": 0.5,
+      "f1-score": 0.47224080267558527,
+      "support": 789.0
+    },
+    "weighted avg": {
+      "precision": 0.8006733909378158,
+      "recall": 0.8948035487959443,
+      "f1-score": 0.8451254922407179,
+      "support": 789.0
+    }
+  },
+  "Cardiomegaly": {
+    "0": {
+      "precision": 0.9011406844106464,
+      "recall": 1.0,
+      "f1-score": 0.948,
+      "support": 711.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 78.0
+    },
+    "accuracy": 0.9011406844106464,
+    "macro avg": {
+      "precision": 0.4505703422053232,
+      "recall": 0.5,
+      "f1-score": 0.474,
+      "support": 789.0
+    },
+    "weighted avg": {
+      "precision": 0.8120545331000881,
+      "recall": 0.9011406844106464,
+      "f1-score": 0.8542813688212928,
+      "support": 789.0
+    }
+  },
+  "Effusion": {
+    "0": {
+      "precision": 0.8808618504435995,
+      "recall": 1.0,
+      "f1-score": 0.9366576819407008,
+      "support": 695.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 94.0
+    },
+    "accuracy": 0.8808618504435995,
+    "macro avg": {
+      "precision": 0.4404309252217998,
+      "recall": 0.5,
+      "f1-score": 0.4683288409703504,
+      "support": 789.0
+    },
+    "weighted avg": {
+      "precision": 0.7759175995669223,
+      "recall": 0.8808618504435995,
+      "f1-score": 0.8250660189464981,
+      "support": 789.0
+    }
+  },
+  "Infiltration": {
+    "0": {
+      "precision": 0.8124207858048162,
+      "recall": 1.0,
+      "f1-score": 0.8965034965034965,
+      "support": 641.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 148.0
+    },
+    "accuracy": 0.8124207858048162,
+    "macro avg": {
+      "precision": 0.4062103929024081,
+      "recall": 0.5,
+      "f1-score": 0.44825174825174824,
+      "support": 789.0
+    },
+    "weighted avg": {
+      "precision": 0.660027533207715,
+      "recall": 0.8124207858048162,
+      "f1-score": 0.7283380751061359,
+      "support": 789.0
+    }
+  },
+  "Mass": {
+    "0": {
+      "precision": 0.9809885931558935,
+      "recall": 1.0,
+      "f1-score": 0.9904030710172744,
+      "support": 774.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 15.0
+    },
+    "accuracy": 0.9809885931558935,
+    "macro avg": {
+      "precision": 0.49049429657794674,
+      "recall": 0.5,
+      "f1-score": 0.4952015355086372,
+      "support": 789.0
+    },
+    "weighted avg": {
+      "precision": 0.9623386199019792,
+      "recall": 0.9809885931558935,
+      "f1-score": 0.9715741152945127,
+      "support": 789.0
+    }
+  },
+  "Nodule": {
+    "0": {
+      "precision": 0.9721166032953105,
+      "recall": 1.0,
+      "f1-score": 0.9858611825192802,
+      "support": 767.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 22.0
+    },
+    "accuracy": 0.9721166032953105,
+    "macro avg": {
+      "precision": 0.48605830164765523,
+      "recall": 0.5,
+      "f1-score": 0.4929305912596401,
+      "support": 789.0
+    },
+    "weighted avg": {
+      "precision": 0.945010690402412,
+      "recall": 0.9721166032953105,
+      "f1-score": 0.9583720240713409,
+      "support": 789.0
+    }
+  },
+  "Pneumonia": {
+    "0": {
+      "precision": 0.9860583016476553,
+      "recall": 1.0,
+      "f1-score": 0.9929802169751116,
+      "support": 778.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 11.0
+    },
+    "accuracy": 0.9860583016476553,
+    "macro avg": {
+      "precision": 0.49302915082382764,
+      "recall": 0.5,
+      "f1-score": 0.4964901084875558,
+      "support": 789.0
+    },
+    "weighted avg": {
+      "precision": 0.9723109742482583,
+      "recall": 0.9860583016476553,
+      "f1-score": 0.9791363863201987,
+      "support": 789.0
+    }
+  },
+  "Pneumothorax": {
+    "0": {
+      "precision": 0.9771863117870723,
+      "recall": 1.0,
+      "f1-score": 0.9884615384615385,
+      "support": 771.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 18.0
+    },
+    "accuracy": 0.9771863117870723,
+    "macro avg": {
+      "precision": 0.48859315589353614,
+      "recall": 0.5,
+      "f1-score": 0.49423076923076925,
+      "support": 789.0
+    },
+    "weighted avg": {
+      "precision": 0.9548930879440212,
+      "recall": 0.9771863117870723,
+      "f1-score": 0.9659110851126061,
+      "support": 789.0
+    }
+  },
+  "Consolidation": {
+    "0": {
+      "precision": 0.9543726235741445,
+      "recall": 1.0,
+      "f1-score": 0.9766536964980544,
+      "support": 753.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 36.0
+    },
+    "accuracy": 0.9543726235741445,
+    "macro avg": {
+      "precision": 0.47718631178707227,
+      "recall": 0.5,
+      "f1-score": 0.4883268482490272,
+      "support": 789.0
+    },
+    "weighted avg": {
+      "precision": 0.9108271046277958,
+      "recall": 0.9543726235741445,
+      "f1-score": 0.9320915506502344,
+      "support": 789.0
+    }
+  },
+  "Edema": {
+    "0": {
+      "precision": 0.9581749049429658,
+      "recall": 1.0,
+      "f1-score": 0.9786407766990292,
+      "support": 756.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 33.0
+    },
+    "accuracy": 0.9581749049429658,
+    "macro avg": {
+      "precision": 0.4790874524714829,
+      "recall": 0.5,
+      "f1-score": 0.4893203883495146,
+      "support": 789.0
+    },
+    "weighted avg": {
+      "precision": 0.9180991484624615,
+      "recall": 0.9581749049429658,
+      "f1-score": 0.9377090331869025,
+      "support": 789.0
+    }
+  },
+  "Emphysema": {
+    "0": {
+      "precision": 0.9619771863117871,
+      "recall": 1.0,
+      "f1-score": 0.9806201550387597,
+      "support": 759.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 30.0
+    },
+    "accuracy": 0.9619771863117871,
+    "macro avg": {
+      "precision": 0.48098859315589354,
+      "recall": 0.5,
+      "f1-score": 0.4903100775193798,
+      "support": 789.0
+    },
+    "weighted avg": {
+      "precision": 0.9254001069843427,
+      "recall": 0.9619771863117871,
+      "f1-score": 0.9433342175848144,
+      "support": 789.0
+    }
+  },
+  "Fibrosis": {
+    "0": {
+      "precision": 0.9784537389100126,
+      "recall": 1.0,
+      "f1-score": 0.9891095451633568,
+      "support": 772.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 17.0
+    },
+    "accuracy": 0.9784537389100126,
+    "macro avg": {
+      "precision": 0.4892268694550063,
+      "recall": 0.5,
+      "f1-score": 0.4945547725816784,
+      "support": 789.0
+    },
+    "weighted avg": {
+      "precision": 0.9573717191869832,
+      "recall": 0.9784537389100126,
+      "f1-score": 0.9677979326566686,
+      "support": 789.0
+    }
+  },
+  "Pleural_Thickening": {
+    "0": {
+      "precision": 0.9670468948035488,
+      "recall": 1.0,
+      "f1-score": 0.9832474226804123,
+      "support": 763.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 26.0
+    },
+    "accuracy": 0.9670468948035488,
+    "macro avg": {
+      "precision": 0.4835234474017744,
+      "recall": 0.5,
+      "f1-score": 0.49162371134020616,
+      "support": 789.0
+    },
+    "weighted avg": {
+      "precision": 0.9351796967491859,
+      "recall": 0.9670468948035488,
+      "f1-score": 0.9508463669266851,
+      "support": 789.0
+    }
+  },
+  "Hernia": {
+    "0": {
+      "precision": 0.9987325728770595,
+      "recall": 1.0,
+      "f1-score": 0.9993658845909955,
+      "support": 788.0
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "accuracy": 0.9987325728770595,
+    "macro avg": {
+      "precision": 0.49936628643852976,
+      "recall": 0.5,
+      "f1-score": 0.49968294229549776,
+      "support": 789.0
+    },
+    "weighted avg": {
+      "precision": 0.9974667521256311,
+      "recall": 0.9987325728770595,
+      "f1-score": 0.9980992611631235,
+      "support": 789.0
+    }
+  }
+}

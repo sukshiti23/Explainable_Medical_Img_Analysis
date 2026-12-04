@@ -1,0 +1,110 @@
+{
+  "threshold": 0.5,
+  "macro": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.4926014899666485,
+    "average_precision": 0.06813818594104523
+  },
+  "per_label": {
+    "Atelectasis": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.551469333424349,
+      "average_precision": 0.14940818008243426
+    },
+    "Cardiomegaly": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5758051137797973,
+      "average_precision": 0.16557006332242757
+    },
+    "Effusion": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.4518750956681463,
+      "average_precision": 0.10865928974746535
+    },
+    "Infiltration": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5511447484926424,
+      "average_precision": 0.22724196305996397
+    },
+    "Mass": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.49267872523686473,
+      "average_precision": 0.0188495111511316
+    },
+    "Nodule": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5011852554225436,
+      "average_precision": 0.02767796125063689
+    },
+    "Pneumonia": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.581093713484459,
+      "average_precision": 0.019766656009082173
+    },
+    "Pneumothorax": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5575731373396743,
+      "average_precision": 0.02710344185711126
+    },
+    "Consolidation": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.443153312675225,
+      "average_precision": 0.045804932104136435
+    },
+    "Edema": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.6318742985409652,
+      "average_precision": 0.07415629616407501
+    },
+    "Emphysema": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5170838823012736,
+      "average_precision": 0.040962501223984385
+    },
+    "Fibrosis": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.40178299298994213,
+      "average_precision": 0.01745709372189178
+    },
+    "Pleural_Thickening": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.4556910978929328,
+      "average_precision": 0.029723918449236802
+    },
+    "Hernia": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.18401015228426398,
+      "average_precision": 0.0015527950310559005
+    }
+  }
+}
