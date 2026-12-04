@@ -11,7 +11,7 @@ from datasets.dataset import load_metadata, split_metadata
 from datasets.dataloader import make_dataset
 from datasets.preprocessing import validate_config
 from models.densenet121 import build_model
-from models.train import Trainer
+from models.train_draft import Trainer
 from models.predict import load_predictor
 from utils.helpers import load_config
 from utils.logger import get_logger
